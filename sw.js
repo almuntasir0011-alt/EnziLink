@@ -1,5 +1,5 @@
-const CACHE_NAME='enzilink-pwa-v9';
-const APP_SHELL=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icon.svg'];
+const CACHE_NAME='enzilink-pwa-v10';
+const APP_SHELL=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icon.svg','./italian-learning.html','./italian-learning-enhancements.js','./italian-vocabulary-111.json','./italian-grammar-a-z.json','./italian-a1-a2-course.json'];
 
 self.addEventListener('install', event => {
   event.waitUntil(
