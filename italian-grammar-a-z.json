@@ -1,0 +1,161 @@
+{
+  "note": "A–Z is a learner-friendly index, not an official CEFR or Italian grammar classification. Some letters are used for spelling/pronunciation and review topics.",
+  "topics": [
+    [
+      "A",
+      "Articoli",
+      "il libro, la casa, un amico, una scuola",
+      "নির্দিষ্ট article (il/la) ও অনির্দিষ্ট article (un/una) noun-এর gender/number অনুযায়ী বদলায়।"
+    ],
+    [
+      "B",
+      "Basic sentence order",
+      "Io lavoro a Dhaka. / Maria studia italiano.",
+      "সাধারণ বাক্য: Subject + Verb + Object/Complement।"
+    ],
+    [
+      "C",
+      "Chiamarsi & common verbs",
+      "Mi chiamo Ali. / Lavoro ogni giorno.",
+      "নিজের পরিচয় ও নিয়মিত কাজ বোঝাতে chiamarsi এবং present tense।"
+    ],
+    [
+      "D",
+      "Dimostrativi",
+      "questo libro, quella casa",
+      "এই/ওই বোঝাতে questo/quello; noun-এর সঙ্গে gender ও number মেলে।"
+    ],
+    [
+      "E",
+      "Essere",
+      "Sono bengalese. / Siamo pronti.",
+      "পরিচয়, জাতীয়তা, অবস্থা ও অনেক adjective-এর সঙ্গে essere।"
+    ],
+    [
+      "F",
+      "Femminile e maschile",
+      "un ragazzo, una ragazza",
+      "অনেক noun -o masculine, -a feminine; তবে ব্যতিক্রম আছে।"
+    ],
+    [
+      "G",
+      "Genere e numero",
+      "il libro → i libri; la casa → le case",
+      "singular/plural এবং article/adjective agreement।"
+    ],
+    [
+      "H",
+      "Avere",
+      "Ho venticinque anni. / Hai fame?",
+      "বয়স ও কিছু অনুভূতি/অবস্থা avere দিয়ে বলা হয়।"
+    ],
+    [
+      "I",
+      "Indefiniti",
+      "un, uno, una, un’",
+      "অনির্দিষ্ট article-এর ব্যবহার ও সঠিক রূপ।"
+    ],
+    [
+      "J",
+      "Lettere straniere",
+      "jeans, jazz",
+      "J/K/W/X/Y সাধারণ ইতালীয় শব্দে বিরল; বেশিরভাগ loanword-এ দেখা যায়।"
+    ],
+    [
+      "K",
+      "Loanwords",
+      "weekend, kiwi",
+      "বিদেশি শব্দে K/W ইত্যাদি থাকতে পারে; উচ্চারণ শব্দভেদে শিখতে হয়।"
+    ],
+    [
+      "L",
+      "Luogo e preposizioni",
+      "a Roma, in Italia, da Marco",
+      "a/in/da/di/con/su/per/tra/fra-এর প্রাথমিক ব্যবহার।"
+    ],
+    [
+      "M",
+      "Modali",
+      "Posso entrare? Devo studiare. Voglio imparare.",
+      "potere, dovere, volere + infinitive।"
+    ],
+    [
+      "N",
+      "Negazione",
+      "Non capisco. Non lavoro oggi.",
+      "সাধারণত verb-এর আগে non বসে।"
+    ],
+    [
+      "O",
+      "Oggetti e pronomi",
+      "Lo vedo. Le telefono.",
+      "direct/indirect object pronoun-এর পরিচয়।"
+    ],
+    [
+      "P",
+      "Presente",
+      "parlo, prendi, dormono",
+      "-are/-ere/-ire নিয়মিত verb এবং গুরুত্বপূর্ণ irregular verb।"
+    ],
+    [
+      "Q",
+      "Question words",
+      "chi, che cosa, dove, quando, perché, come",
+      "প্রশ্ন তৈরি ও প্রশ্নবোধক শব্দের অবস্থান।"
+    ],
+    [
+      "R",
+      "Riflessivi",
+      "Mi sveglio alle sette.",
+      "mi/ti/si/ci/vi/si সহ reflexive verb।"
+    ],
+    [
+      "S",
+      "Singolare e plurale",
+      "amico/amici; città/città",
+      "plural ending ও অপরিবর্তিত কিছু noun।"
+    ],
+    [
+      "T",
+      "Tempi passati",
+      "Ho lavorato. Sono andato/a.",
+      "passato prossimo: avere/essere + participio passato।"
+    ],
+    [
+      "U",
+      "Uso degli avverbi",
+      "spesso, sempre, già, ancora",
+      "frequency/time adverb দিয়ে বাক্য সমৃদ্ধ করা।"
+    ],
+    [
+      "V",
+      "Verbi e futuro",
+      "Domani lavorerò. / Vado a lavorare.",
+      "future simple ও কাছাকাছি ভবিষ্যৎ প্রকাশের উপায়।"
+    ],
+    [
+      "W",
+      "Word stress & pronunciation",
+      "città, telefono, elettricista",
+      "শব্দের stress, double consonant ও syllable practice।"
+    ],
+    [
+      "X",
+      "Xtra: ci e ne",
+      "Ci vado. Ne voglio due.",
+      "ci ও ne-এর প্রচলিত ব্যবহার; ধাপে ধাপে শিখতে হবে।"
+    ],
+    [
+      "Y",
+      "Yes/No & short answers",
+      "Sì, certo. No, non posso.",
+      "সংক্ষিপ্ত স্বাভাবিক উত্তর ও ভদ্র কথোপকথন।"
+    ],
+    [
+      "Z",
+      "Zero-to-A2 review",
+      "Presentazione + daily dialogue",
+      "সব grammar পুনরালোচনা করে বাস্তব কথোপকথনে ব্যবহার।"
+    ]
+  ]
+}

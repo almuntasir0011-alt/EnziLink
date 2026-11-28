@@ -1,0 +1,141 @@
+{
+  "title": "Italiano facile per parlanti bengalesi",
+  "reference": "CEFR A1–A2 communicative goals",
+  "units": [
+    {
+      "level": "A1",
+      "title": "Primi contatti",
+      "goals": [
+        "greetings and introductions",
+        "name, nationality, residence, family"
+      ],
+      "grammar": [
+        "alphabet and spelling",
+        "subject pronouns",
+        "essere, avere, chiamarsi",
+        "gender and number",
+        "definite and indefinite articles"
+      ],
+      "speaking": [
+        "introduce yourself in 5 sentences",
+        "ask and answer personal questions"
+      ]
+    },
+    {
+      "level": "A1",
+      "title": "Numeri, giorni e orari",
+      "goals": [
+        "numbers, dates, time, weekdays, months, seasons"
+      ],
+      "grammar": [
+        "cardinal numbers",
+        "question words",
+        "present tense regular -are verbs"
+      ],
+      "speaking": [
+        "say today's date",
+        "ask what time it is"
+      ]
+    },
+    {
+      "level": "A1",
+      "title": "La vita quotidiana",
+      "goals": [
+        "daily routine, food, shopping, likes"
+      ],
+      "grammar": [
+        "-ere and -ire verbs",
+        "non negation",
+        "piacere",
+        "frequency adverbs",
+        "c'è / ci sono"
+      ],
+      "speaking": [
+        "order food politely",
+        "describe a simple routine"
+      ]
+    },
+    {
+      "level": "A1",
+      "title": "Casa e città",
+      "goals": [
+        "describe home, places, directions and transport"
+      ],
+      "grammar": [
+        "adjective agreement",
+        "prepositions a/in/da",
+        "possessives",
+        "modal verbs potere/dovere/volere"
+      ],
+      "speaking": [
+        "describe a room",
+        "ask for and give directions"
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "Viaggi e servizi",
+      "goals": [
+        "travel, hotel, transport, basic services"
+      ],
+      "grammar": [
+        "passato prossimo with avere/essere",
+        "past participle agreement basics",
+        "direct object pronouns"
+      ],
+      "speaking": [
+        "check into a hotel",
+        "explain a simple problem"
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "Esperienze e routine",
+      "goals": [
+        "past experiences, childhood, daily activities"
+      ],
+      "grammar": [
+        "imperfetto introduction",
+        "passato prossimo vs imperfetto",
+        "reflexive verbs"
+      ],
+      "speaking": [
+        "tell a short story about yesterday"
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "Al lavoro",
+      "goals": [
+        "workplace, job tasks, safety and instructions"
+      ],
+      "grammar": [
+        "imperative",
+        "future simple",
+        "comparatives",
+        "indirect object pronouns"
+      ],
+      "speaking": [
+        "describe your job",
+        "ask for clarification at work"
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "Conversazione e autonomia",
+      "goals": [
+        "plans, opinions, health, appointments, simple messages"
+      ],
+      "grammar": [
+        "conditional polite requests",
+        "relative che/chi",
+        "stare + gerundio",
+        "review of core tenses"
+      ],
+      "speaking": [
+        "make an appointment",
+        "hold a 2-minute everyday conversation"
+      ]
+    }
+  ]
+}
