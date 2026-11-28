@@ -51,15 +51,9 @@
 <section class="panel" style="margin-top:22px" id="grammar-a-z">
 <h2>Grammar A–Z · ব্যাকরণ শেখার রোডম্যাপ</h2><p class="muted">প্রতিটি বিষয় উদাহরণ, বাংলা ব্যাখ্যা ও অনুশীলনসহ ধারাবাহিকভাবে পড়ার জন্য সাজানো হয়েছে।</p>
 <div class="lesson-grid" id="grammar-units"><p class="muted">Grammar A–Z লোড হচ্ছে…</p></div>
-<div class="lesson-grid" style="margin-top:12px">
-<article class="lesson"><b>A–F</b><p><strong>A</strong> Articles (il/la/un/una)<br><strong>B</strong> Basic word order<br><strong>C</strong> Common conjunctions<br><strong>D</strong> Demonstratives (questo/quello)<br><strong>E</strong> Essere &amp; stare<br><strong>F</strong> Feminine/masculine nouns</p></article>
-<article class="lesson"><b>G–L</b><p><strong>G</strong> Gender &amp; number<br><strong>H</strong> avere expressions<br><strong>I</strong> Indefinite articles<br><strong>J</strong> Loan words &amp; spelling<br><strong>K</strong> Foreign-letter words<br><strong>L</strong> Locations &amp; prepositions</p></article>
-<article class="lesson"><b>M–R</b><p><strong>M</strong> Modal verbs (potere/dovere/volere)<br><strong>N</strong> Negation (non)<br><strong>O</strong> Object pronouns<br><strong>P</strong> Present tense<br><strong>Q</strong> Question forms<br><strong>R</strong> Reflexive verbs</p></article>
-<article class="lesson"><b>S–Z</b><p><strong>S</strong> Singular/plural<br><strong>T</strong> Past: passato prossimo<br><strong>U</strong> Useful adverbs<br><strong>V</strong> Future &amp; verb families<br><strong>W</strong> Word stress<br><strong>X</strong> Expressions with “ci”<br><strong>Y</strong> Yes/no &amp; short answers<br><strong>Z</strong> Zero-to-fluency review</p></article>
-</div>
 </section>
 <section class="panel" style="margin-top:22px" id="path">
-<h2>A1–A2 পাঠক্রম</h2><p class="muted">CEFR-এর বাস্তব যোগাযোগভিত্তিক লক্ষ্য অনুসারে সাজানো ৮টি মডিউল।</p><div class="lesson-grid" id="course-units"><p class="muted">পাঠক্রম লোড হচ্ছে…</p></div><div class="lesson-grid" style="margin-top:12px">
+<h2>A1–A2 পাঠক্রম</h2><p class="muted">CEFR-এর বাস্তব যোগাযোগভিত্তিক লক্ষ্য অনুসারে সাজানো ৮টি মডিউল। A1-এ সহজ পরিচয় ও দৈনন্দিন প্রয়োজন; A2-এ পরিচিত বিষয়ে সরল তথ্য বিনিময় ও অতীত অভিজ্ঞতা বর্ণনা। <a href="https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search" target="_blank" rel="noopener noreferrer">CEFR official descriptors ↗</a></p><div class="lesson-grid" id="course-units"><p class="muted">পাঠক্রম লোড হচ্ছে…</p></div><div class="lesson-grid" style="margin-top:12px">
 <article class="lesson"><b>A1 · Unit 1–4</b><p>Greetings, alphabet &amp; pronunciation; introducing yourself; numbers, dates and time; family and daily routine.</p></article>
 <article class="lesson"><b>A1 · Unit 5–8</b><p>Food and shopping; directions and transport; home and city; present tense and basic questions.</p></article>
 <article class="lesson"><b>A2 · Unit 1–4</b><p>Describe past events; passato prossimo; travel and accommodation; health and appointments.</p></article>
@@ -74,15 +68,11 @@
 let words=[];
 let flash=[];
 let fi=0;
-/* Starter dataset is loaded from italian-vocabulary-100.json. */
-const oldWords=[
-["ciao","চাও","hello / bye","হ্যালো / বিদায়"],["buongiorno","বুয়োনজর্নো","good morning / good day","সুপ্রভাত / শুভদিন"],["buonasera","বুয়োনাসেরা","good evening","শুভ সন্ধ্যা"],["grazie","গ্রাৎসিয়ে","thank you","ধন্যবাদ"],["prego","প্রেগো","you're welcome","স্বাগতম"],["per favore","পের ফাভোরে","please","দয়া করে"],["scusa","স্কুজা","sorry / excuse me","দুঃখিত"],["sì","সি","yes","হ্যাঁ"],["no","নো","no","না"],["acqua","আক্কুয়া","water","পানি"],["pane","পানে","bread","রুটি"],["casa","কাজা","house / home","বাড়ি"],["lavoro","লাভোরো","work / job","কাজ / চাকরি"],["famiglia","ফামিলিয়া","family","পরিবার"],["amico","আমিকো","friend (male)","বন্ধু"],["amica","আমিকা","friend (female)","বান্ধবী"],["oggi","ওজ্জি","today","আজ"],["domani","দোমানি","tomorrow","আগামীকাল"],["elettricista","এলেত্ত্রিচিস্তা","electrician","ইলেকট্রিশিয়ান"],["sicurezza","সিকুরেৎসা","safety / security","নিরাপত্তা"]];
-
 function speak(t){if(!('speechSynthesis'in window)){alert('এই ব্রাউজারে অডিও সুবিধা নেই।');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='it-IT';u.rate=.82;speechSynthesis.speak(u)}
 function renderWords(){
  let q=document.getElementById('search').value.toLowerCase();
  let rows=words.filter(w=>[w.italian,w.bengali_pronunciation,w.english_meaning,w.english_pronunciation,w.bengali_meaning].join(' ').toLowerCase().includes(q));
- document.getElementById('wordrows').innerHTML=rows.map(w=>'<tr><td><b>'+w.italian+'</b></td><td>'+w.bengali_pronunciation+'</td><td>'+w.english_meaning+'</td><td>'+w.english_pronunciation+'</td><td>'+w.bengali_meaning+'</td><td><button class="listen" onclick="speak('+JSON.stringify(w.italian)+')">🔊</button></td></tr>').join('');
+ document.getElementById('wordrows').innerHTML=rows.map(w=>'<tr><td><b>'+w.italian+'</b></td><td>'+w.bengali_pronunciation+'</td><td>'+w.english_meaning+'</td><td>'+w.english_pronunciation+'</td><td>'+w.bengali_meaning+'</td><td><button class="listen" data-word="'+encodeURIComponent(w.italian)+'">🔊</button></td></tr>').join('');document.querySelectorAll('#wordrows .listen').forEach(btn=>btn.addEventListener('click',()=>speak(decodeURIComponent(btn.dataset.word))));
 }
 function nextFlash(){if(!flash.length)return;fi=(fi+1)%flash.length;document.getElementById('flashword').textContent=flash[fi].italian;document.getElementById('flashmeaning').textContent=flash[fi].bengali_meaning;document.getElementById('flashmeaning').hidden=true}
 async function loadVocabulary(){
