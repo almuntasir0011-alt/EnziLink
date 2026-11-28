@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "description": "100 carefully selected starter entries; not the requested complete 5,000-word lexicon. Bengali pronunciation and English pronunciation cues are learner approximations.",
+  "description": "111 starter vocabulary entries. This is a partial starter dataset, not the requested 5,000-word lexicon. Bengali pronunciation and English pronunciation cues are learner approximations.",
   "fields": [
     "italian",
     "bengali_pronunciation",
@@ -11,7 +11,7 @@
   "words": [
     {
       "italian": "ciao",
-      "bengali_pronunciation": "չাও",
+      "bengali_pronunciation": "চাও",
       "english_meaning": "hello / bye",
       "english_pronunciation": "হেলো / বাই",
       "bengali_meaning": "হ্যালো / বিদায়"
