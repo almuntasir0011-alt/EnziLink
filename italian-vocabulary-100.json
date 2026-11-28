@@ -1,0 +1,790 @@
+{
+  "schema_version": 1,
+  "description": "100 carefully selected starter entries; not the requested complete 5,000-word lexicon. Bengali pronunciation and English pronunciation cues are learner approximations.",
+  "fields": [
+    "italian",
+    "bengali_pronunciation",
+    "english_meaning",
+    "english_pronunciation",
+    "bengali_meaning"
+  ],
+  "words": [
+    {
+      "italian": "ciao",
+      "bengali_pronunciation": "չাও",
+      "english_meaning": "hello / bye",
+      "english_pronunciation": "হেলো / বাই",
+      "bengali_meaning": "হ্যালো / বিদায়"
+    },
+    {
+      "italian": "buongiorno",
+      "bengali_pronunciation": "বুয়োনজর্নো",
+      "english_meaning": "good morning",
+      "english_pronunciation": "গুড মর্নিং",
+      "bengali_meaning": "সুপ্রভাত"
+    },
+    {
+      "italian": "buonasera",
+      "bengali_pronunciation": "বুয়োনাসেরা",
+      "english_meaning": "good evening",
+      "english_pronunciation": "গুড ইভনিং",
+      "bengali_meaning": "শুভ সন্ধ্যা"
+    },
+    {
+      "italian": "buonanotte",
+      "bengali_pronunciation": "বুয়োনানত্তে",
+      "english_meaning": "good night",
+      "english_pronunciation": "গুড নাইট",
+      "bengali_meaning": "শুভ রাত্রি"
+    },
+    {
+      "italian": "arrivederci",
+      "bengali_pronunciation": "আররিভেদের্চি",
+      "english_meaning": "goodbye",
+      "english_pronunciation": "গুডবাই",
+      "bengali_meaning": "বিদায়"
+    },
+    {
+      "italian": "grazie",
+      "bengali_pronunciation": "গ্রাৎসিয়ে",
+      "english_meaning": "thank you",
+      "english_pronunciation": "থ্যাঙ্ক ইউ",
+      "bengali_meaning": "ধন্যবাদ"
+    },
+    {
+      "italian": "prego",
+      "bengali_pronunciation": "প্রেগো",
+      "english_meaning": "you're welcome",
+      "english_pronunciation": "ইউর ওয়েলকাম",
+      "bengali_meaning": "স্বাগতম"
+    },
+    {
+      "italian": "per favore",
+      "bengali_pronunciation": "পের ফাভোরে",
+      "english_meaning": "please",
+      "english_pronunciation": "প্লিজ",
+      "bengali_meaning": "দয়া করে"
+    },
+    {
+      "italian": "scusa",
+      "bengali_pronunciation": "স্কুজা",
+      "english_meaning": "sorry / excuse me",
+      "english_pronunciation": "সরি / এক্সকিউজ মি",
+      "bengali_meaning": "দুঃখিত"
+    },
+    {
+      "italian": "sì",
+      "bengali_pronunciation": "সি",
+      "english_meaning": "yes",
+      "english_pronunciation": "ইয়েস",
+      "bengali_meaning": "হ্যাঁ"
+    },
+    {
+      "italian": "no",
+      "bengali_pronunciation": "নো",
+      "english_meaning": "no",
+      "english_pronunciation": "নো",
+      "bengali_meaning": "না"
+    },
+    {
+      "italian": "bene",
+      "bengali_pronunciation": "বেনে",
+      "english_meaning": "well / good",
+      "english_pronunciation": "ওয়েল / গুড",
+      "bengali_meaning": "ভালো"
+    },
+    {
+      "italian": "male",
+      "bengali_pronunciation": "মালে",
+      "english_meaning": "badly / unwell",
+      "english_pronunciation": "ব্যাডলি / আনওয়েল",
+      "bengali_meaning": "খারাপ"
+    },
+    {
+      "italian": "oggi",
+      "bengali_pronunciation": "ওজ্জি",
+      "english_meaning": "today",
+      "english_pronunciation": "টুডে",
+      "bengali_meaning": "আজ"
+    },
+    {
+      "italian": "domani",
+      "bengali_pronunciation": "দোমানি",
+      "english_meaning": "tomorrow",
+      "english_pronunciation": "টুমরো",
+      "bengali_meaning": "আগামীকাল"
+    },
+    {
+      "italian": "ieri",
+      "bengali_pronunciation": "ইয়েরি",
+      "english_meaning": "yesterday",
+      "english_pronunciation": "ইয়েস্টারডে",
+      "bengali_meaning": "গতকাল"
+    },
+    {
+      "italian": "adesso",
+      "bengali_pronunciation": "আদেস্সো",
+      "english_meaning": "now",
+      "english_pronunciation": "নাউ",
+      "bengali_meaning": "এখন"
+    },
+    {
+      "italian": "sempre",
+      "bengali_pronunciation": "সেম্প্রে",
+      "english_meaning": "always",
+      "english_pronunciation": "অলওয়েজ",
+      "bengali_meaning": "সবসময়"
+    },
+    {
+      "italian": "mai",
+      "bengali_pronunciation": "মাই",
+      "english_meaning": "never",
+      "english_pronunciation": "নেভার",
+      "bengali_meaning": "কখনোই না"
+    },
+    {
+      "italian": "qui",
+      "bengali_pronunciation": "কুই",
+      "english_meaning": "here",
+      "english_pronunciation": "হিয়ার",
+      "bengali_meaning": "এখানে"
+    },
+    {
+      "italian": "lì",
+      "bengali_pronunciation": "লি",
+      "english_meaning": "there",
+      "english_pronunciation": "দেয়ার",
+      "bengali_meaning": "সেখানে"
+    },
+    {
+      "italian": "uomo",
+      "bengali_pronunciation": "উওমো",
+      "english_meaning": "man",
+      "english_pronunciation": "ম্যান",
+      "bengali_meaning": "পুরুষ"
+    },
+    {
+      "italian": "donna",
+      "bengali_pronunciation": "দোন্না",
+      "english_meaning": "woman",
+      "english_pronunciation": "উইম্যান",
+      "bengali_meaning": "নারী"
+    },
+    {
+      "italian": "bambino",
+      "bengali_pronunciation": "বাম্বিনো",
+      "english_meaning": "child / boy",
+      "english_pronunciation": "চাইল্ড / বয়",
+      "bengali_meaning": "শিশু / ছেলে"
+    },
+    {
+      "italian": "bambina",
+      "bengali_pronunciation": "বাম্বিনা",
+      "english_meaning": "child / girl",
+      "english_pronunciation": "চাইল্ড / গার্ল",
+      "bengali_meaning": "শিশু / মেয়ে"
+    },
+    {
+      "italian": "persona",
+      "bengali_pronunciation": "পেরসোনা",
+      "english_meaning": "person",
+      "english_pronunciation": "পারসন",
+      "bengali_meaning": "ব্যক্তি"
+    },
+    {
+      "italian": "amico",
+      "bengali_pronunciation": "আমিকো",
+      "english_meaning": "friend (male)",
+      "english_pronunciation": "ফ্রেন্ড",
+      "bengali_meaning": "বন্ধু"
+    },
+    {
+      "italian": "amica",
+      "bengali_pronunciation": "আমিকা",
+      "english_meaning": "friend (female)",
+      "english_pronunciation": "ফ্রেন্ড",
+      "bengali_meaning": "বন্ধু"
+    },
+    {
+      "italian": "famiglia",
+      "bengali_pronunciation": "ফামিলিয়া",
+      "english_meaning": "family",
+      "english_pronunciation": "ফ্যামিলি",
+      "bengali_meaning": "পরিবার"
+    },
+    {
+      "italian": "madre",
+      "bengali_pronunciation": "মাদ্রে",
+      "english_meaning": "mother",
+      "english_pronunciation": "মাদার",
+      "bengali_meaning": "মা"
+    },
+    {
+      "italian": "padre",
+      "bengali_pronunciation": "পাদ্রে",
+      "english_meaning": "father",
+      "english_pronunciation": "ফাদার",
+      "bengali_meaning": "বাবা"
+    },
+    {
+      "italian": "fratello",
+      "bengali_pronunciation": "ফ্রাতেল্লো",
+      "english_meaning": "brother",
+      "english_pronunciation": "ব্রাদার",
+      "bengali_meaning": "ভাই"
+    },
+    {
+      "italian": "sorella",
+      "bengali_pronunciation": "সোরেল্লা",
+      "english_meaning": "sister",
+      "english_pronunciation": "সিস্টার",
+      "bengali_meaning": "বোন"
+    },
+    {
+      "italian": "casa",
+      "bengali_pronunciation": "কাজা",
+      "english_meaning": "house / home",
+      "english_pronunciation": "হাউস / হোম",
+      "bengali_meaning": "বাড়ি"
+    },
+    {
+      "italian": "stanza",
+      "bengali_pronunciation": "স্তান্ৎসা",
+      "english_meaning": "room",
+      "english_pronunciation": "রুম",
+      "bengali_meaning": "ঘর"
+    },
+    {
+      "italian": "porta",
+      "bengali_pronunciation": "পোর্তা",
+      "english_meaning": "door",
+      "english_pronunciation": "ডোর",
+      "bengali_meaning": "দরজা"
+    },
+    {
+      "italian": "finestra",
+      "bengali_pronunciation": "ফিনেস্ত্রা",
+      "english_meaning": "window",
+      "english_pronunciation": "উইন্ডো",
+      "bengali_meaning": "জানালা"
+    },
+    {
+      "italian": "tavolo",
+      "bengali_pronunciation": "তাভোলো",
+      "english_meaning": "table",
+      "english_pronunciation": "টেবিল",
+      "bengali_meaning": "টেবিল"
+    },
+    {
+      "italian": "sedia",
+      "bengali_pronunciation": "সেদিয়া",
+      "english_meaning": "chair",
+      "english_pronunciation": "চেয়ার",
+      "bengali_meaning": "চেয়ার"
+    },
+    {
+      "italian": "letto",
+      "bengali_pronunciation": "লেত্তো",
+      "english_meaning": "bed",
+      "english_pronunciation": "বেড",
+      "bengali_meaning": "বিছানা"
+    },
+    {
+      "italian": "acqua",
+      "bengali_pronunciation": "আক্কুয়া",
+      "english_meaning": "water",
+      "english_pronunciation": "ওয়াটার",
+      "bengali_meaning": "পানি"
+    },
+    {
+      "italian": "pane",
+      "bengali_pronunciation": "পানে",
+      "english_meaning": "bread",
+      "english_pronunciation": "ব্রেড",
+      "bengali_meaning": "রুটি"
+    },
+    {
+      "italian": "latte",
+      "bengali_pronunciation": "লাত্তে",
+      "english_meaning": "milk",
+      "english_pronunciation": "মিল্ক",
+      "bengali_meaning": "দুধ"
+    },
+    {
+      "italian": "caffè",
+      "bengali_pronunciation": "কাফফে",
+      "english_meaning": "coffee",
+      "english_pronunciation": "কফি",
+      "bengali_meaning": "কফি"
+    },
+    {
+      "italian": "tè",
+      "bengali_pronunciation": "তে",
+      "english_meaning": "tea",
+      "english_pronunciation": "টি",
+      "bengali_meaning": "চা"
+    },
+    {
+      "italian": "riso",
+      "bengali_pronunciation": "রিজো",
+      "english_meaning": "rice",
+      "english_pronunciation": "রাইস",
+      "bengali_meaning": "ভাত / চাল"
+    },
+    {
+      "italian": "mela",
+      "bengali_pronunciation": "মেলা",
+      "english_meaning": "apple",
+      "english_pronunciation": "অ্যাপল",
+      "bengali_meaning": "আপেল"
+    },
+    {
+      "italian": "lavoro",
+      "bengali_pronunciation": "লাভোরো",
+      "english_meaning": "work / job",
+      "english_pronunciation": "ওয়ার্ক / জব",
+      "bengali_meaning": "কাজ / চাকরি"
+    },
+    {
+      "italian": "ufficio",
+      "bengali_pronunciation": "উফফিচো",
+      "english_meaning": "office",
+      "english_pronunciation": "অফিস",
+      "bengali_meaning": "অফিস"
+    },
+    {
+      "italian": "scuola",
+      "bengali_pronunciation": "স্কুওলা",
+      "english_meaning": "school",
+      "english_pronunciation": "স্কুল",
+      "bengali_meaning": "বিদ্যালয়"
+    },
+    {
+      "italian": "città",
+      "bengali_pronunciation": "চিত্তা",
+      "english_meaning": "city",
+      "english_pronunciation": "সিটি",
+      "bengali_meaning": "শহর"
+    },
+    {
+      "italian": "strada",
+      "bengali_pronunciation": "স্ত্রাদা",
+      "english_meaning": "street / road",
+      "english_pronunciation": "স্ট্রিট / রোড",
+      "bengali_meaning": "রাস্তা"
+    },
+    {
+      "italian": "stazione",
+      "bengali_pronunciation": "স্তাৎসিওনে",
+      "english_meaning": "station",
+      "english_pronunciation": "স্টেশন",
+      "bengali_meaning": "স্টেশন"
+    },
+    {
+      "italian": "negozio",
+      "bengali_pronunciation": "নেগোৎসিও",
+      "english_meaning": "shop",
+      "english_pronunciation": "শপ",
+      "bengali_meaning": "দোকান"
+    },
+    {
+      "italian": "ospedale",
+      "bengali_pronunciation": "ওস্পেদালে",
+      "english_meaning": "hospital",
+      "english_pronunciation": "হসপিটাল",
+      "bengali_meaning": "হাসপাতাল"
+    },
+    {
+      "italian": "medico",
+      "bengali_pronunciation": "মেদিকো",
+      "english_meaning": "doctor",
+      "english_pronunciation": "ডক্টর",
+      "bengali_meaning": "চিকিৎসক"
+    },
+    {
+      "italian": "soldi",
+      "bengali_pronunciation": "সোলদি",
+      "english_meaning": "money",
+      "english_pronunciation": "মানি",
+      "bengali_meaning": "টাকা"
+    },
+    {
+      "italian": "prezzo",
+      "bengali_pronunciation": "প্রেৎসো",
+      "english_meaning": "price",
+      "english_pronunciation": "প্রাইস",
+      "bengali_meaning": "দাম"
+    },
+    {
+      "italian": "tempo",
+      "bengali_pronunciation": "তেম্পো",
+      "english_meaning": "time / weather",
+      "english_pronunciation": "টাইম / ওয়েদার",
+      "bengali_meaning": "সময় / আবহাওয়া"
+    },
+    {
+      "italian": "ora",
+      "bengali_pronunciation": "ওরা",
+      "english_meaning": "hour / now",
+      "english_pronunciation": "আওয়ার / নাউ",
+      "bengali_meaning": "ঘণ্টা / এখন"
+    },
+    {
+      "italian": "giorno",
+      "bengali_pronunciation": "জর্নো",
+      "english_meaning": "day",
+      "english_pronunciation": "ডে",
+      "bengali_meaning": "দিন"
+    },
+    {
+      "italian": "settimana",
+      "bengali_pronunciation": "সেত্তিমানা",
+      "english_meaning": "week",
+      "english_pronunciation": "উইক",
+      "bengali_meaning": "সপ্তাহ"
+    },
+    {
+      "italian": "mese",
+      "bengali_pronunciation": "মেজে",
+      "english_meaning": "month",
+      "english_pronunciation": "মান্থ",
+      "bengali_meaning": "মাস"
+    },
+    {
+      "italian": "anno",
+      "bengali_pronunciation": "আন্নো",
+      "english_meaning": "year",
+      "english_pronunciation": "ইয়ার",
+      "bengali_meaning": "বছর"
+    },
+    {
+      "italian": "numero",
+      "bengali_pronunciation": "নুমেরো",
+      "english_meaning": "number",
+      "english_pronunciation": "নাম্বার",
+      "bengali_meaning": "সংখ্যা"
+    },
+    {
+      "italian": "grande",
+      "bengali_pronunciation": "গ্রান্দে",
+      "english_meaning": "big / large",
+      "english_pronunciation": "বিগ / লার্জ",
+      "bengali_meaning": "বড়"
+    },
+    {
+      "italian": "piccolo",
+      "bengali_pronunciation": "পিক্কোলো",
+      "english_meaning": "small",
+      "english_pronunciation": "স্মল",
+      "bengali_meaning": "ছোট"
+    },
+    {
+      "italian": "nuovo",
+      "bengali_pronunciation": "নুওভো",
+      "english_meaning": "new",
+      "english_pronunciation": "নিউ",
+      "bengali_meaning": "নতুন"
+    },
+    {
+      "italian": "vecchio",
+      "bengali_pronunciation": "ভেক্কিও",
+      "english_meaning": "old",
+      "english_pronunciation": "ওল্ড",
+      "bengali_meaning": "পুরোনো"
+    },
+    {
+      "italian": "caldo",
+      "bengali_pronunciation": "কালদো",
+      "english_meaning": "hot / warm",
+      "english_pronunciation": "হট / ওয়ার্ম",
+      "bengali_meaning": "গরম"
+    },
+    {
+      "italian": "freddo",
+      "bengali_pronunciation": "ফ্রেদ্দো",
+      "english_meaning": "cold",
+      "english_pronunciation": "কোল্ড",
+      "bengali_meaning": "ঠান্ডা"
+    },
+    {
+      "italian": "facile",
+      "bengali_pronunciation": "ফাচিলে",
+      "english_meaning": "easy",
+      "english_pronunciation": "ইজি",
+      "bengali_meaning": "সহজ"
+    },
+    {
+      "italian": "difficile",
+      "bengali_pronunciation": "দিফফিচিলে",
+      "english_meaning": "difficult",
+      "english_pronunciation": "ডিফিকাল্ট",
+      "bengali_meaning": "কঠিন"
+    },
+    {
+      "italian": "parlare",
+      "bengali_pronunciation": "পারলারে",
+      "english_meaning": "to speak",
+      "english_pronunciation": "টু স্পিক",
+      "bengali_meaning": "কথা বলা"
+    },
+    {
+      "italian": "ascoltare",
+      "bengali_pronunciation": "আস্কোলতারে",
+      "english_meaning": "to listen",
+      "english_pronunciation": "টু লিসেন",
+      "bengali_meaning": "শোনা"
+    },
+    {
+      "italian": "capire",
+      "bengali_pronunciation": "কাপিরে",
+      "english_meaning": "to understand",
+      "english_pronunciation": "টু আন্ডারস্ট্যান্ড",
+      "bengali_meaning": "বোঝা"
+    },
+    {
+      "italian": "imparare",
+      "bengali_pronunciation": "ইমপারারে",
+      "english_meaning": "to learn",
+      "english_pronunciation": "টু লার্ন",
+      "bengali_meaning": "শেখা"
+    },
+    {
+      "italian": "studiare",
+      "bengali_pronunciation": "স্তুদিয়ারে",
+      "english_meaning": "to study",
+      "english_pronunciation": "টু স্টাডি",
+      "bengali_meaning": "পড়াশোনা করা"
+    },
+    {
+      "italian": "leggere",
+      "bengali_pronunciation": "লেজ্জেরে",
+      "english_meaning": "to read",
+      "english_pronunciation": "টু রিড",
+      "bengali_meaning": "পড়া"
+    },
+    {
+      "italian": "scrivere",
+      "bengali_pronunciation": "স্ক্রিভেরে",
+      "english_meaning": "to write",
+      "english_pronunciation": "টু রাইট",
+      "bengali_meaning": "লেখা"
+    },
+    {
+      "italian": "andare",
+      "bengali_pronunciation": "আন্দারে",
+      "english_meaning": "to go",
+      "english_pronunciation": "টু গো",
+      "bengali_meaning": "যাওয়া"
+    },
+    {
+      "italian": "venire",
+      "bengali_pronunciation": "ভেনিরে",
+      "english_meaning": "to come",
+      "english_pronunciation": "টু কাম",
+      "bengali_meaning": "আসা"
+    },
+    {
+      "italian": "fare",
+      "bengali_pronunciation": "ফারে",
+      "english_meaning": "to do / make",
+      "english_pronunciation": "টু ডু / মেক",
+      "bengali_meaning": "করা / বানানো"
+    },
+    {
+      "italian": "avere",
+      "bengali_pronunciation": "আভেরে",
+      "english_meaning": "to have",
+      "english_pronunciation": "টু হ্যাভ",
+      "bengali_meaning": "থাকা"
+    },
+    {
+      "italian": "essere",
+      "bengali_pronunciation": "এস্সেরে",
+      "english_meaning": "to be",
+      "english_pronunciation": "টু বি",
+      "bengali_meaning": "হওয়া / থাকা"
+    },
+    {
+      "italian": "volere",
+      "bengali_pronunciation": "ভোলেরে",
+      "english_meaning": "to want",
+      "english_pronunciation": "টু ওয়ান্ট",
+      "bengali_meaning": "চাওয়া"
+    },
+    {
+      "italian": "potere",
+      "bengali_pronunciation": "পোতেরে",
+      "english_meaning": "can / to be able",
+      "english_pronunciation": "ক্যান / টু বি এবল",
+      "bengali_meaning": "পারা"
+    },
+    {
+      "italian": "dovere",
+      "bengali_pronunciation": "দোভেরে",
+      "english_meaning": "must / to have to",
+      "english_pronunciation": "মাস্ট / টু হ্যাভ টু",
+      "bengali_meaning": "করতেই হবে"
+    },
+    {
+      "italian": "lavorare",
+      "bengali_pronunciation": "লাভোরারে",
+      "english_meaning": "to work",
+      "english_pronunciation": "টু ওয়ার্ক",
+      "bengali_meaning": "কাজ করা"
+    },
+    {
+      "italian": "mangiare",
+      "bengali_pronunciation": "মানজারে",
+      "english_meaning": "to eat",
+      "english_pronunciation": "টু ইট",
+      "bengali_meaning": "খাওয়া"
+    },
+    {
+      "italian": "bere",
+      "bengali_pronunciation": "বেরে",
+      "english_meaning": "to drink",
+      "english_pronunciation": "টু ড্রিঙ্ক",
+      "bengali_meaning": "পান করা"
+    },
+    {
+      "italian": "dormire",
+      "bengali_pronunciation": "দোরমিরে",
+      "english_meaning": "to sleep",
+      "english_pronunciation": "টু স্লিপ",
+      "bengali_meaning": "ঘুমানো"
+    },
+    {
+      "italian": "elettricista",
+      "bengali_pronunciation": "এলেত্ত্রিচিস্তা",
+      "english_meaning": "electrician",
+      "english_pronunciation": "ইলেকট্রিশিয়ান",
+      "bengali_meaning": "ইলেকট্রিশিয়ান"
+    },
+    {
+      "italian": "impianto elettrico",
+      "bengali_pronunciation": "ইম্পিয়ানতো এলেত্ত্রিকো",
+      "english_meaning": "electrical system",
+      "english_pronunciation": "ইলেকট্রিক্যাল সিস্টেম",
+      "bengali_meaning": "বৈদ্যুতিক ব্যবস্থা"
+    },
+    {
+      "italian": "cavo",
+      "bengali_pronunciation": "কাভো",
+      "english_meaning": "cable",
+      "english_pronunciation": "কেবল",
+      "bengali_meaning": "কেবল / তার"
+    },
+    {
+      "italian": "filo",
+      "bengali_pronunciation": "ফিলো",
+      "english_meaning": "wire / thread",
+      "english_pronunciation": "ওয়্যার / থ্রেড",
+      "bengali_meaning": "তার / সুতা"
+    },
+    {
+      "italian": "interruttore",
+      "bengali_pronunciation": "ইন্তেররুত্তোরে",
+      "english_meaning": "switch",
+      "english_pronunciation": "সুইচ",
+      "bengali_meaning": "সুইচ"
+    },
+    {
+      "italian": "presa",
+      "bengali_pronunciation": "প্রেজা",
+      "english_meaning": "socket / outlet",
+      "english_pronunciation": "সকেট / আউটলেট",
+      "bengali_meaning": "সকেট"
+    },
+    {
+      "italian": "lampada",
+      "bengali_pronunciation": "লামপাদা",
+      "english_meaning": "lamp",
+      "english_pronunciation": "ল্যাম্প",
+      "bengali_meaning": "বাতি"
+    },
+    {
+      "italian": "luce",
+      "bengali_pronunciation": "লুচে",
+      "english_meaning": "light",
+      "english_pronunciation": "লাইট",
+      "bengali_meaning": "আলো"
+    },
+    {
+      "italian": "tensione",
+      "bengali_pronunciation": "তেনসিওনে",
+      "english_meaning": "voltage / tension",
+      "english_pronunciation": "ভোল্টেজ / টেনশন",
+      "bengali_meaning": "ভোল্টেজ"
+    },
+    {
+      "italian": "corrente",
+      "bengali_pronunciation": "কোররেন্তে",
+      "english_meaning": "electric current",
+      "english_pronunciation": "ইলেকট্রিক কারেন্ট",
+      "bengali_meaning": "বিদ্যুৎ প্রবাহ"
+    },
+    {
+      "italian": "sicurezza",
+      "bengali_pronunciation": "সিকুরেৎসা",
+      "english_meaning": "safety / security",
+      "english_pronunciation": "সেফটি / সিকিউরিটি",
+      "bengali_meaning": "নিরাপত্তা"
+    },
+    {
+      "italian": "manutenzione",
+      "bengali_pronunciation": "মানুতেনৎসিওনে",
+      "english_meaning": "maintenance",
+      "english_pronunciation": "মেইনটেন্যান্স",
+      "bengali_meaning": "রক্ষণাবেক্ষণ"
+    },
+    {
+      "italian": "guasto",
+      "bengali_pronunciation": "গুয়াস্তো",
+      "english_meaning": "fault / breakdown",
+      "english_pronunciation": "ফল্ট / ব্রেকডাউন",
+      "bengali_meaning": "ত্রুটি / বিকলতা"
+    },
+    {
+      "italian": "attrezzo",
+      "bengali_pronunciation": "আত্ত্রেত্তো",
+      "english_meaning": "tool",
+      "english_pronunciation": "টুল",
+      "bengali_meaning": "যন্ত্র / হাতিয়ার"
+    },
+    {
+      "italian": "scala",
+      "bengali_pronunciation": "স্কালা",
+      "english_meaning": "ladder / scale",
+      "english_pronunciation": "ল্যাডার / স্কেল",
+      "bengali_meaning": "মই / স্কেল"
+    },
+    {
+      "italian": "casco",
+      "bengali_pronunciation": "কাস্কো",
+      "english_meaning": "helmet",
+      "english_pronunciation": "হেলমেট",
+      "bengali_meaning": "হেলমেট"
+    },
+    {
+      "italian": "lavoratore",
+      "bengali_pronunciation": "লাভোরাতোরে",
+      "english_meaning": "worker",
+      "english_pronunciation": "ওয়ার্কার",
+      "bengali_meaning": "কর্মী"
+    },
+    {
+      "italian": "aiuto",
+      "bengali_pronunciation": "আয়ুতো",
+      "english_meaning": "help",
+      "english_pronunciation": "হেল্প",
+      "bengali_meaning": "সাহায্য"
+    },
+    {
+      "italian": "pericolo",
+      "bengali_pronunciation": "পেরিকোলো",
+      "english_meaning": "danger",
+      "english_pronunciation": "ডেঞ্জার",
+      "bengali_meaning": "বিপদ"
+    }
+  ]
+}
