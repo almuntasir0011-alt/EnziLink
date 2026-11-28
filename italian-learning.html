@@ -104,7 +104,7 @@ async function loadVocabulary(){
  catch(e){document.getElementById('vocab-count').textContent='শব্দ তালিকা লোড হয়নি; পেজ Refresh করুন।';}
 }
 async function loadCourse(){
- try{const r=await fetch('italian-a1-a2-course.json');const data=await r.json();document.getElementById('course-units').innerHTML=data.units.map((u,i)=>'<article class="lesson"><b>'+u.level+' · Unit '+(i+1)+'</b><h3>'+u.title+'</h3><p><strong>Topics:</strong> '+u.goals.join('; ')+'</p><p><strong>Grammar:</strong> '+u.grammar.join('; ')+'</p><p><strong>Speaking:</strong> '+u.speaking.join('; ')+'</p></article>').join('');}
+ try{const r=await fetch('italian-a1-a2-course.json');const data=await r.json();document.getElementById('course-units').innerHTML=data.units.map((u,i)=>'<article class="lesson"><b>'+u.level+' · Unit '+(i+1)+'</b><h3>'+u.title+'</h3><p>'+u.lesson_bn+'</p><p><strong>Topics:</strong> '+u.goals.join('; ')+'</p><p><strong>Grammar:</strong> '+u.grammar.join('; ')+'</p><p><strong>Speaking:</strong> '+u.speaking.join('; ')+'</p><h4>Examples</h4>'+u.examples.map(e=>'<p><b>'+e.italian+'</b> — '+e.bengali+'</p>').join('')+'<p><b>Practice:</b> '+u.exercise.question+'</p><details><summary>Answer</summary><p>'+u.exercise.answer+'</p></details></article>').join('');}
  catch(e){document.getElementById('course-units').textContent='পাঠক্রম লোড করা যায়নি।'}
 }
 async function loadGrammar(){
