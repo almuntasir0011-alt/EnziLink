@@ -7,7 +7,7 @@
 <title>Italian Learning Hub | EnziVolt Education</title>
 <style>
 :root{color-scheme:dark;--bg:#08111f;--panel:#101e31;--line:#26364d;--gold:#e8bd62;--muted:#a9b7ca;--white:#f5f7fb}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#182b42 0,transparent 35%),var(--bg);color:var(--white);font:16px/1.6 system-ui,-apple-system,"Noto Sans Bengali",sans-serif}a{color:inherit}header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px clamp(18px,5vw,70px);border-bottom:1px solid var(--line)}.brand{font-weight:800;text-decoration:none;letter-spacing:.2px}.brand b{display:inline-grid;place-items:center;background:var(--gold);color:#111a27;width:32px;height:32px;border-radius:9px;margin-right:8px}.brand span{color:var(--gold)}.back{border:1px solid var(--line);border-radius:12px;padding:9px 14px;text-decoration:none;color:var(--muted)}main{max-width:1100px;margin:auto;padding:32px 20px 60px}.hero{padding:36px 0 28px}.eyebrow{color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:.12em}.hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.13;margin:12px 0}.hero p{max-width:700px;color:var(--muted)}.hero strong{color:var(--gold)}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.chip{border:1px solid var(--line);background:#0c1929;border-radius:999px;padding:7px 12px;color:#d7e0ed;font-size:.88rem}.layout{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin-top:20px}.panel{background:linear-gradient(160deg,#122238,#0d1929);border:1px solid var(--line);border-radius:20px;padding:22px}.panel h2,.panel h3{margin-top:0}.muted{color:var(--muted)}.section-title{margin:34px 0 14px}.lesson-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.lesson{border:1px solid var(--line);border-radius:15px;padding:16px;background:#0c1929}.lesson b{display:block;color:var(--gold);margin-bottom:7px}.lesson p{font-size:.9rem;color:var(--muted);margin:0}.tools{display:flex;flex-wrap:wrap;gap:10px}.btn{border:1px solid var(--line);background:#18283c;color:var(--white);border-radius:12px;padding:10px 14px;cursor:pointer;font:inherit}.btn.primary{background:var(--gold);color:#17202b;border-color:var(--gold);font-weight:700}.vocab-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.vocab-tools input{flex:1;min-width:180px;background:#07111e;color:var(--white);border:1px solid var(--line);border-radius:12px;padding:11px;font:inherit}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:520px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}th{color:var(--gold);font-size:.86rem}td small{display:block;color:var(--muted)}.listen{border:1px solid var(--line);background:#18283c;border-radius:9px;padding:6px 10px;color:var(--white);cursor:pointer}.practice{display:flex;flex-direction:column;gap:10px}.practice .answer{font-size:1.5rem;color:var(--gold);font-weight:700}.photo-grid img{display:block;width:100%;height:180px;object-fit:cover;border-radius:10px;margin-bottom:12px}.photo-grid small{display:block;font-size:.75rem;color:var(--muted);margin:10px 0}.foot{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--muted);font-size:.85rem}@media(max-width:760px){.layout{grid-template-columns:1fr}.lesson-grid{grid-template-columns:1fr 1fr}}@media(max-width:480px){header{align-items:flex-start}.lesson-grid{grid-template-columns:1fr}.panel{padding:16px}}
-</style>
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.lesson-grid#learning-stats{grid-template-columns:repeat(3,1fr)}#quiz-options .btn{text-align:left;white-space:normal}.btn:disabled{opacity:.55;cursor:default}@media(max-width:600px){.lesson-grid#learning-stats{grid-template-columns:1fr 1fr}}</style>
 </head>
 <body>
 <header><a class="brand" href="https://enzivolt.almuntasir0011.workers.dev/"><b>E</b> Enzi<span>Volt</span> <small>Education</small></a><a class="back" href="index.html">← EnziLink Home</a></header>
@@ -36,18 +36,23 @@
 <article class="lesson"><b>05 · Work Italian</b><h3>কাজের ভাষা</h3><p>কর্মক্ষেত্র, নিরাপত্তা, টুলস ও ইলেকট্রিক্যাল কাজের শব্দ।</p></article>
 <article class="lesson"><b>06 · Essentials</b><h3>মৌলিক তথ্য</h3><p>মাস, সপ্তাহের দিন, সংখ্যা, Roman numerals ও তারিখ।</p></article>
 </div>
+<section class="panel" style="margin-top:22px" id="learning-progress">
+<h2>আমার শেখার অগ্রগতি · Il mio progresso</h2>
+<p class="muted">শেখা শব্দ, প্রিয় শব্দ ও কুইজের সেরা ফলাফল এই ডিভাইসের ব্রাউজারে সংরক্ষিত থাকবে।</p>
+<div class="lesson-grid" id="learning-stats"><p class="muted">অগ্রগতি লোড হচ্ছে…</p></div>
+<div class="layout" style="margin-top:16px">
+<div class="panel" style="padding:14px"><div id="daily-word"><p class="muted">আজকের শব্দ লোড হচ্ছে…</p></div></div>
+<div class="panel" style="padding:14px"><h3>শব্দভান্ডার কুইজ · Quiz</h3><p class="muted">শব্দের বাংলা অর্থ বেছে নিন। প্রতিটি সঠিক উত্তরে স্কোর বাড়বে।</p><div id="vocab-quiz"><p class="muted">কুইজ লোড হচ্ছে…</p></div></div>
+</div>
+</section>
 <section class="panel" style="margin-top:22px"><h2>শব্দ শেখার টেবিল</h2><p class="muted">বর্তমানে ১১১টি যাচাইযোগ্য প্রাথমিক শব্দ যোগ করা হয়েছে; এটি সম্পূর্ণ ৫,০০০ শব্দ নয়। উচ্চারণ শুনতে 🔊 চাপুন।</p><p id="vocab-count" class="muted">শব্দ তালিকা লোড হচ্ছে…</p>
 <div class="vocab-tools"><input id="search" placeholder="ইতালিয়ান বা বাংলা শব্দ খুঁজুন…" oninput="renderWords()"><button class="btn" onclick="document.getElementById('search').value='';renderWords()">সব দেখুন</button></div>
 <div class="table-wrap"><table><thead><tr><th>Italiano</th><th>বাংলা উচ্চারণ</th><th>English meaning</th><th>English pronunciation</th><th>বাংলা অর্থ</th><th>Audio</th></tr></thead><tbody id="wordrows"></tbody></table></div>
 </section>
-<section class="panel" style="margin-top:22px"><h2>মৌলিক Grammar</h2><p><b>Essere — হওয়া</b></p><p>Io sono — আমি আছি / আমি হই</p><p>Tu sei — তুমি আছ / তুমি হও</p><p>Lui/Lei è — সে আছে / সে হয়</p><button class="btn primary" onclick="speak('Io sono, tu sei, lui è, noi siamo, voi siete, loro sono')">🔊 essere ক্রিয়া শুনুন</button><hr style="border-color:var(--line);margin:20px 0"><p><b>Avere — থাকা /拥有</b></p><p>Io ho — আমার আছে</p><p>Tu hai — তোমার আছে</p><button class="btn" onclick="speak('Io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno')">🔊 avere ক্রিয়া শুনুন</button></section>
+<section class="panel" style="margin-top:22px"><h2>মৌলিক Grammar</h2><p><b>Essere — হওয়া</b></p><p>Io sono — আমি আছি / আমি হই</p><p>Tu sei — তুমি আছ / তুমি হও</p><p>Lui/Lei è — সে আছে / সে হয়</p><button class="btn primary" onclick="speak('Io sono, tu sei, lui è, noi siamo, voi siete, loro sono')">🔊 essere ক্রিয়া শুনুন</button><hr style="border-color:var(--line);margin:20px 0"><p><b>Avere — থাকা</b></p><p>Io ho — আমার আছে</p><p>Tu hai — তোমার আছে</p><button class="btn" onclick="speak('Io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno')">🔊 avere ক্রিয়া শুনুন</button></section>
 
-<section class="panel" style="margin-top:22px" id="calendar">
-<h2>ক্যালেন্ডার ও সংখ্যা · Calendario e numeri</h2>
-<div class="layout" style="margin-top:0">
-<div><h3>সপ্তাহের দিন</h3><p>Lunedì — সোমবার · Martedì — মঙ্গলবার · Mercoledì — বুধবার · Giovedì — বৃহস্পতিবার · Venerdì — শুক্রবার · Sabato — শনিবার · Domenica — রবিবার</p><h3>মাসের নাম</h3><p>Gennaio — জানুয়ারি · Febbraio — ফেব্রুয়ারি · Marzo — মার্চ · Aprile — এপ্রিল · Maggio — মে · Giugno — জুন · Luglio — জুলাই · Agosto — আগস্ট · Settembre — সেপ্টেম্বর · Ottobre — অক্টোবর · Novembre — নভেম্বর · Dicembre — ডিসেম্বর</p></div>
-<div><h3>সংখ্যা ০–১০</h3><p>zero, uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci</p><h3>Roman numerals</h3><p>I=1 · V=5 · X=10 · L=50 · C=100 · D=500 · M=1000</p><label for="roman-number">সংখ্যা লিখুন (1–3999)</label><input id="roman-number" type="number" min="1" max="3999" value="2026" style="width:100%;margin:8px 0;background:#07111e;color:white;border:1px solid var(--line);border-radius:10px;padding:10px"><button class="btn primary" onclick="convertRoman()">Roman-এ রূপান্তর</button><p id="roman-result" class="answer">MMXXVI</p></div>
-</div></section>
+<section class="panel" style="margin-top:22px" id="roman-numerals"><h2>Roman numerals · রোমান সংখ্যা</h2><p class="muted">I=1 · V=5 · X=10 · L=50 · C=100 · D=500 · M=1000</p><label for="roman-number">সংখ্যা লিখুন (1–3999)</label><input id="roman-number" type="number" min="1" max="3999" value="2026" style="width:100%;margin:8px 0;background:#07111e;color:white;border:1px solid var(--line);border-radius:10px;padding:10px"><button class="btn primary" onclick="convertRoman()">Roman-এ রূপান্তর</button><p id="roman-result" class="answer">MMXXVI</p></section>
+<section class="panel" style="margin-top:22px" id="quality-check"><h2>Learning Hub Quality Check</h2><p class="muted">Run a quick check of the learning data and browser features on this device.</p><button class="btn primary" id="run-selftest" type="button">Run quality check</button><div id="selftest-output" class="muted" role="status" aria-live="polite" style="margin-top:12px">Not checked yet.</div></section>
 <section class="panel" style="margin-top:22px" id="grammar-a-z">
 <h2>Grammar A–Z · ব্যাকরণ শেখার রোডম্যাপ</h2><p class="muted">প্রতিটি বিষয় উদাহরণ, বাংলা ব্যাখ্যা ও অনুশীলনসহ ধারাবাহিকভাবে পড়ার জন্য সাজানো হয়েছে।</p>
 <div class="lesson-grid" id="grammar-units"><p class="muted">Grammar A–Z লোড হচ্ছে…</p></div>
@@ -66,8 +71,33 @@
 <article class="lesson"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tools_for_electric_works.JPG" alt="Electrician's work tools"><b>Gli attrezzi · কাজের যন্ত্র</b><p>gli attrezzi — যন্ত্রপাতি<br>il cacciavite — স্ক্রু ড্রাইভার<br>la pinza — প্লায়ার্স</p><small>Photo: Dmitry G · <a href="https://commons.wikimedia.org/wiki/File:Tools_for_electric_works.JPG" target="_blank" rel="noopener noreferrer">Source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></small><button class="btn" onclick="speak('Gli attrezzi, il cacciavite, la pinza')">🔊 শুনুন</button></article>
 <article class="lesson"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Electric_screwdriver.jpg" alt="Electric screwdriver"><b>Il cacciavite elettrico · বৈদ্যুতিক স্ক্রু ড্রাইভার</b><p>elettrico — বৈদ্যুতিক<br>il cacciavite — স্ক্রু ড্রাইভার</p><small>Photo: Jiří Sedláček · <a href="https://commons.wikimedia.org/wiki/File:Electric_screwdriver.jpg" target="_blank" rel="noopener noreferrer">Source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></small><button class="btn" onclick="speak('Il cacciavite elettrico')">🔊 শুনুন</button></article>
 </div></section>
+<section class="panel" style="margin-top:22px" id="calendar-numbers">
+<h2>মাস, সপ্তাহের দিন ও সংখ্যা · Calendario e numeri</h2>
+<p class="muted">ইতালিয়ান ভাষায় সপ্তাহের দিনের নাম সাধারণত ছোট হাতের অক্ষরে লেখা হয়।</p>
+<div class="lesson-grid">
+<article class="lesson"><b>I giorni della settimana</b><p>lunedì — সোমবার<br>martedì — মঙ্গলবার<br>mercoledì — বুধবার<br>giovedì — বৃহস্পতিবার<br>venerdì — শুক্রবার<br>sabato — শনিবার<br>domenica — রবিবার</p><button class="btn" onclick="speak('lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica')">🔊 দিনগুলো শুনুন</button></article>
+<article class="lesson"><b>I mesi dell’anno</b><p>gennaio — জানুয়ারি<br>febbraio — ফেব্রুয়ারি<br>marzo — মার্চ<br>aprile — এপ্রিল<br>maggio — মে<br>giugno — জুন<br>luglio — জুলাই<br>agosto — আগস্ট<br>settembre — সেপ্টেম্বর<br>ottobre — অক্টোবর<br>novembre — নভেম্বর<br>dicembre — ডিসেম্বর</p><button class="btn" onclick="speak('gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre')">🔊 মাসগুলো শুনুন</button></article>
+<article class="lesson"><b>I numeri · 0–20</b><p>zero 0 · uno 1 · due 2 · tre 3 · quattro 4<br>cinque 5 · sei 6 · sette 7 · otto 8 · nove 9<br>dieci 10 · undici 11 · dodici 12 · tredici 13<br>quattordici 14 · quindici 15 · sedici 16<br>diciassette 17 · diciotto 18 · diciannove 19 · venti 20</p><button class="btn" onclick="speak('zero, uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci, undici, dodici, tredici, quattordici, quindici, sedici, diciassette, diciotto, diciannove, venti')">🔊 সংখ্যা শুনুন</button></article>
+</div>
+<p><b>দশকের সংখ্যা:</b> trenta 30 · quaranta 40 · cinquanta 50 · sessanta 60 · settanta 70 · ottanta 80 · novanta 90 · cento 100 · mille 1,000</p>
+</section>
+
+<section class="panel" style="margin-top:22px" id="complete-learning-plan">
+<h2>সম্পূর্ণ Italian Learning Hub · শেখার পূর্ণ পরিকল্পনা</h2>
+<p class="muted">এই তালিকায় ইতালিয়ান শেখার জন্য আগে দেওয়া সব মূল নির্দেশনা এক জায়গায় রাখা হলো। পোর্টালটি ধাপে ধাপে সম্প্রসারিত হবে; কোনো অসম্পূর্ণ অংশকে সম্পূর্ণ বলা হচ্ছে না।</p>
+<div class="lesson-grid">
+<article class="lesson"><b>✓ যুক্ত করা হয়েছে</b><h3>বর্তমান শেখার সুবিধা</h3><p>বাংলা ব্যাখ্যা ও অর্থ; ইতালিয়ান শব্দের বাংলা উচ্চারণ; English meaning ও pronunciation; browser audio; শব্দ খোঁজা; flashcard; কুইজ; local progress ও favourites; Roman numeral converter; A1–A2 course index; Grammar A–Z index; মাস, সপ্তাহের দিন ও প্রাথমিক সংখ্যা; কাজের/ইলেকট্রিক্যাল ইতালিয়ান; ছবি-ভিত্তিক শব্দ; self-test.</p></article>
+<article class="lesson"><b>⏳ সম্প্রসারণের লক্ষ্য</b><h3>৫,০০০ শব্দভান্ডার</h3><p>লক্ষ্য: ৫,০০০ স্বতন্ত্র ইতালিয়ান শব্দ/প্রয়োজনীয় phrase। প্রতিটি রেকর্ডে ইতালিয়ান শব্দ, বাংলা উচ্চারণ, Italian-English meaning, English pronunciation এবং বাংলা অর্থ থাকবে। বর্তমানে সংযুক্ত ডেটাসেটটি প্রাথমিক ১১১ শব্দ—৫,০০০ নয়।</p></article>
+<article class="lesson"><b>⏳ আলাদা শিক্ষাসামগ্রী</b><h3>২,০০০ শব্দের PDF</h3><p>লক্ষ্য: ২,০০০ নতুন/নির্বাচিত শব্দের PDF; পাঁচটি কলাম—Italian word, Italian-এর বাংলা উচ্চারণ, Italian-English meaning, English meaning-এর উচ্চারণ, Italian-এর বাংলা অর্থ। PDF তৈরি ও যাচাই হলে এখানেই ডাউনলোড লিংক যোগ হবে।</p></article>
+<article class="lesson"><b>⏳ বিস্তারিত পাঠ</b><h3>Grammar A–Z ও A1–A2</h3><p>প্রতিটি Grammar বিষয় বাংলা ব্যাখ্যা, গঠন, উদাহরণ, অনুবাদ, সাধারণ ভুল ও অনুশীলনসহ পূর্ণ পাঠে সম্প্রসারণ; A1 ও A2-তে ধাপে ধাপে পাঠ, সংলাপ, listening/speaking/reading/writing practice এবং উত্তর।</p></article>
+<article class="lesson"><b>⏳ মৌলিক বিষয়</b><h3>সম্পূর্ণ reference lessons</h3><p>মাসের নাম, সপ্তাহের নাম, ০–১০০০+ সংখ্যা, Roman numerals, তারিখ ও সময়, বর্ণমালা ও উচ্চারণ, প্রয়োজনীয় দৈনন্দিন বাক্য, পরিবার, খাবার, কেনাকাটা, যাতায়াত, স্বাস্থ্য, বাসস্থান ও কর্মক্ষেত্র।</p></article>
+<article class="lesson"><b>⏳ যাচাই ও উন্নয়ন</b><h3>শিক্ষার মান</h3><p>প্রতিটি শব্দ/উদাহরণের ভাষাগত যাচাই; ছবির উৎস ও লাইসেন্স; mobile/desktop পরীক্ষা; audio fallback; offline/cache পরীক্ষা; accessible controls; নিয়মিত self-test এবং শিক্ষক-পর্যালোচনা।</p></article>
+</div>
+<p class="muted" style="margin-top:14px">এই পোর্টালেই পরবর্তী Italian-learning আপডেট যুক্ত হবে। EnziLink-এর worker directory ও অন্য পেজ আলাদা থাকবে।</p>
+</section>
+
 </main>
-<footer class="foot">EnziVolt Education · Italian Learning Hub<br>EnziVolt Education · Italian Learning Hub. Starter build: 111 vocabulary entries and structured A1–A2 / Grammar A–Z data. The complete 5,000-word lexicon, 2,000-word PDF, and licensed real-photo library are still in progress.</footer>
+<footer class="foot">EnziVolt Education · Italian Learning Hub. This learning hub is an evolving educational resource. Vocabulary, pronunciation approximations, lessons and browser audio should be reviewed by a qualified Italian-language teacher before formal use.</footer>
 <script>
 let words=[];
 let flash=[];
@@ -84,7 +114,7 @@ async function loadVocabulary(){
  catch(e){document.getElementById('vocab-count').textContent='শব্দ তালিকা লোড হয়নি; পেজ Refresh করুন।';}
 }
 async function loadCourse(){
- try{const r=await fetch('italian-a1-a2-course.json');const data=await r.json();document.getElementById('course-units').innerHTML=data.units.map((u,i)=>'<article class="lesson"><b>'+u.level+' · Unit '+(i+1)+'</b><h3>'+u.title+'</h3><p><strong>Topics:</strong> '+u.goals.join('; ')+'</p><p><strong>Grammar:</strong> '+u.grammar.join('; ')+'</p><p><strong>Speaking:</strong> '+u.speaking.join('; ')+'</p></article>').join('');}
+ try{const r=await fetch('italian-a1-a2-course.json');const data=await r.json();document.getElementById('course-units').innerHTML=data.units.map((u,i)=>'<article class="lesson"><b>'+u.level+' · Unit '+(i+1)+'</b><h3>'+u.title+'</h3><p>'+u.lesson_bn+'</p><p><strong>Topics:</strong> '+u.goals.join('; ')+'</p><p><strong>Grammar:</strong> '+u.grammar.join('; ')+'</p><p><strong>Speaking:</strong> '+u.speaking.join('; ')+'</p><h4>Examples</h4>'+u.examples.map(e=>'<p><b>'+e.italian+'</b> — '+e.bengali+'</p>').join('')+'<p><b>Practice:</b> '+u.exercise.question+'</p><details><summary>Answer</summary><p>'+u.exercise.answer+'</p></details></article>').join('');}
  catch(e){document.getElementById('course-units').textContent='পাঠক্রম লোড করা যায়নি।'}
 }
 async function loadGrammar(){
@@ -96,4 +126,5 @@ loadVocabulary();loadCourse();loadGrammar();
 function convertRoman(){let n=parseInt(document.getElementById('roman-number').value,10);if(!Number.isInteger(n)||n<1||n>3999){document.getElementById('roman-result').textContent='১ থেকে ৩৯৯৯ লিখুন';return}let vals=[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']],s='';for(const [v,sy] of vals){while(n>=v){s+=sy;n-=v}}document.getElementById('roman-result').textContent=s}
 
 </script>
+<script src="italian-learning-enhancements.js"></script><script src="italian-learning-selftest.js"></script>
 </body></html>

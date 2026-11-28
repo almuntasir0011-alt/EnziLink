@@ -19,7 +19,26 @@
       "speaking": [
         "introduce yourself in 5 sentences",
         "ask and answer personal questions"
-      ]
+      ],
+      "lesson_bn": "ইতালীয় বর্ণমালা ও পরিচয়: Ciao অনানুষ্ঠানিক, Buongiorno ভদ্র/দিনের অভিবাদন। Mi chiamo + নাম দিয়ে পরিচয় দিন।",
+      "examples": [
+        {
+          "italian": "Mi chiamo Muntasir.",
+          "bengali": "আমার নাম মুনতাসির।"
+        },
+        {
+          "italian": "Sono del Bangladesh.",
+          "bengali": "আমি বাংলাদেশ থেকে এসেছি।"
+        },
+        {
+          "italian": "Piacere di conoscerti.",
+          "bengali": "তোমার সঙ্গে পরিচিত হয়ে ভালো লাগল।"
+        }
+      ],
+      "exercise": {
+        "question": "Complete: Mi ___ Muntasir.",
+        "answer": "chiamo"
+      }
     },
     {
       "level": "A1",
@@ -35,7 +54,26 @@
       "speaking": [
         "say today's date",
         "ask what time it is"
-      ]
+      ],
+      "lesson_bn": "সংখ্যা, দিন ও সময়: সংখ্যার শব্দ মুখস্থ করুন। সপ্তাহের দিন সাধারণত ছোট হাতের অক্ষরে লেখা হয়।",
+      "examples": [
+        {
+          "italian": "Oggi è lunedì.",
+          "bengali": "আজ সোমবার।"
+        },
+        {
+          "italian": "Sono le otto.",
+          "bengali": "এখন আটটা।"
+        },
+        {
+          "italian": "È il 5 maggio.",
+          "bengali": "আজ ৫ মে।"
+        }
+      ],
+      "exercise": {
+        "question": "Translate: আজ মঙ্গলবার।",
+        "answer": "Oggi è martedì."
+      }
     },
     {
       "level": "A1",
@@ -53,7 +91,26 @@
       "speaking": [
         "order food politely",
         "describe a simple routine"
-      ]
+      ],
+      "lesson_bn": "দৈনন্দিন কাজ: -are verb-এ io -o, tu -i, lui/lei -a, noi -iamo, voi -ate, loro -ano।",
+      "examples": [
+        {
+          "italian": "Io lavoro ogni giorno.",
+          "bengali": "আমি প্রতিদিন কাজ করি।"
+        },
+        {
+          "italian": "Tu studi italiano.",
+          "bengali": "তুমি ইতালীয় পড়ো।"
+        },
+        {
+          "italian": "Loro parlano lentamente.",
+          "bengali": "তারা ধীরে কথা বলে।"
+        }
+      ],
+      "exercise": {
+        "question": "Conjugate parlare with io.",
+        "answer": "parlo"
+      }
     },
     {
       "level": "A1",
@@ -70,7 +127,26 @@
       "speaking": [
         "describe a room",
         "ask for and give directions"
-      ]
+      ],
+      "lesson_bn": "পরিবার ও বর্ণনা: adjective সাধারণত noun-এর gender/number অনুযায়ী বদলায়।",
+      "examples": [
+        {
+          "italian": "Mia madre è gentile.",
+          "bengali": "আমার মা সদয়।"
+        },
+        {
+          "italian": "Ho due fratelli.",
+          "bengali": "আমার দুই ভাই আছে।"
+        },
+        {
+          "italian": "La casa è grande.",
+          "bengali": "বাড়িটি বড়।"
+        }
+      ],
+      "exercise": {
+        "question": "Translate: আমার পরিবার ছোট।",
+        "answer": "La mia famiglia è piccola."
+      }
     },
     {
       "level": "A2",
@@ -86,7 +162,26 @@
       "speaking": [
         "check into a hotel",
         "explain a simple problem"
-      ]
+      ],
+      "lesson_bn": "খাবার ও কেনাকাটা: vorrei ভদ্রভাবে কিছু চাইতে ব্যবহৃত হয়।",
+      "examples": [
+        {
+          "italian": "Vorrei un caffè, per favore.",
+          "bengali": "আমি একটি কফি চাই, দয়া করে।"
+        },
+        {
+          "italian": "Quanto costa?",
+          "bengali": "দাম কত?"
+        },
+        {
+          "italian": "Il conto, per favore.",
+          "bengali": "বিলটি দিন, দয়া করে।"
+        }
+      ],
+      "exercise": {
+        "question": "Complete: ___ un panino, per favore.",
+        "answer": "Vorrei"
+      }
     },
     {
       "level": "A2",
@@ -101,7 +196,26 @@
       ],
       "speaking": [
         "tell a short story about yesterday"
-      ]
+      ],
+      "lesson_bn": "শহর ও যাতায়াত: a সাধারণত শহর/গন্তব্যের আগে; in দেশ/অঞ্চলের আগে ব্যবহৃত হয়, তবে ব্যতিক্রম আছে।",
+      "examples": [
+        {
+          "italian": "Vado a Roma.",
+          "bengali": "আমি রোমে যাচ্ছি।"
+        },
+        {
+          "italian": "Abito in Italia.",
+          "bengali": "আমি ইতালিতে থাকি।"
+        },
+        {
+          "italian": "Dov’è la stazione?",
+          "bengali": "স্টেশন কোথায়?"
+        }
+      ],
+      "exercise": {
+        "question": "Translate: আমি মিলানে থাকি।",
+        "answer": "Abito a Milano."
+      }
     },
     {
       "level": "A2",
@@ -118,7 +232,26 @@
       "speaking": [
         "describe your job",
         "ask for clarification at work"
-      ]
+      ],
+      "lesson_bn": "অতীত অভিজ্ঞতা: passato prossimo = avere/essere + participio passato; movement verbs অনেক সময় essere নেয় এবং agreement হয়।",
+      "examples": [
+        {
+          "italian": "Ho lavorato ieri.",
+          "bengali": "আমি গতকাল কাজ করেছি।"
+        },
+        {
+          "italian": "Sono andato a scuola.",
+          "bengali": "আমি স্কুলে গিয়েছিলাম।"
+        },
+        {
+          "italian": "Abbiamo mangiato.",
+          "bengali": "আমরা খেয়েছি।"
+        }
+      ],
+      "exercise": {
+        "question": "Translate: আমি গতকাল পড়েছি।",
+        "answer": "Ho studiato ieri."
+      }
     },
     {
       "level": "A2",
@@ -135,7 +268,26 @@
       "speaking": [
         "make an appointment",
         "hold a 2-minute everyday conversation"
-      ]
+      ],
+      "lesson_bn": "কর্মক্ষেত্র ও পরিকল্পনা: নিরাপত্তা ও নির্দেশ বুঝতে সহজ বাক্য ব্যবহার করুন।",
+      "examples": [
+        {
+          "italian": "Sono un elettricista.",
+          "bengali": "আমি একজন ইলেকট্রিশিয়ান।"
+        },
+        {
+          "italian": "Devo controllare il documento.",
+          "bengali": "আমাকে নথিটি পরীক্ষা করতে হবে।"
+        },
+        {
+          "italian": "Domani lavorerò.",
+          "bengali": "আগামীকাল আমি কাজ করব।"
+        }
+      ],
+      "exercise": {
+        "question": "Complete: Devo ___ (work).",
+        "answer": "lavorare"
+      }
     }
   ]
 }
