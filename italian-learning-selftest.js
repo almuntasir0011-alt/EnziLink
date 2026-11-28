@@ -33,8 +33,8 @@
       check("Resource validation", false, "Could not parse one or more learning files");
     }
     const passed = checks.filter(c=>c.ok).length;
-    const rows = checks.map(c => (c.ok ? "✓ PASS — " : "✗ CHECK — ") + c.name + (c.note ? " ("+c.note+")" : "")).join("\\n");
-    output.textContent = passed + " / " + checks.length + " checks passed.\\n" + rows;
+    const rows = checks.map(c => (c.ok ? "✓ PASS — " : "✗ CHECK — ") + c.name + (c.note ? " ("+c.note+")" : "")).join("\n");
+    output.textContent = passed + " / " + checks.length + " checks passed.\n" + rows;
     button.disabled = false;
   });
 })();
