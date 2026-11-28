@@ -57,6 +57,7 @@
 <div><h3>সপ্তাহের দিন</h3><p>Lunedì — সোমবার · Martedì — মঙ্গলবার · Mercoledì — বুধবার · Giovedì — বৃহস্পতিবার · Venerdì — শুক্রবার · Sabato — শনিবার · Domenica — রবিবার</p><h3>মাসের নাম</h3><p>Gennaio — জানুয়ারি · Febbraio — ফেব্রুয়ারি · Marzo — মার্চ · Aprile — এপ্রিল · Maggio — মে · Giugno — জুন · Luglio — জুলাই · Agosto — আগস্ট · Settembre — সেপ্টেম্বর · Ottobre — অক্টোবর · Novembre — নভেম্বর · Dicembre — ডিসেম্বর</p></div>
 <div><h3>সংখ্যা ০–১০</h3><p>zero, uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci</p><h3>Roman numerals</h3><p>I=1 · V=5 · X=10 · L=50 · C=100 · D=500 · M=1000</p><label for="roman-number">সংখ্যা লিখুন (1–3999)</label><input id="roman-number" type="number" min="1" max="3999" value="2026" style="width:100%;margin:8px 0;background:#07111e;color:white;border:1px solid var(--line);border-radius:10px;padding:10px"><button class="btn primary" onclick="convertRoman()">Roman-এ রূপান্তর</button><p id="roman-result" class="answer">MMXXVI</p></div>
 </div></section>
+<section class="panel" style="margin-top:22px" id="quality-check"><h2>Learning Hub Quality Check</h2><p class="muted">Run a quick check of the learning data and browser features on this device.</p><button class="btn primary" id="run-selftest" type="button">Run quality check</button><div id="selftest-output" class="muted" role="status" aria-live="polite" style="margin-top:12px">Not checked yet.</div></section>
 <section class="panel" style="margin-top:22px" id="grammar-a-z">
 <h2>Grammar A–Z · ব্যাকরণ শেখার রোডম্যাপ</h2><p class="muted">প্রতিটি বিষয় উদাহরণ, বাংলা ব্যাখ্যা ও অনুশীলনসহ ধারাবাহিকভাবে পড়ার জন্য সাজানো হয়েছে।</p>
 <div class="lesson-grid" id="grammar-units"><p class="muted">Grammar A–Z লোড হচ্ছে…</p></div>
@@ -86,7 +87,7 @@
 <p><b>দশকের সংখ্যা:</b> trenta 30 · quaranta 40 · cinquanta 50 · sessanta 60 · settanta 70 · ottanta 80 · novanta 90 · cento 100 · mille 1,000</p>
 </section>
 </main>
-<footer class="foot">EnziVolt Education · Italian Learning Hub<br>EnziVolt Education · Italian Learning Hub. Starter build: 111 vocabulary entries and structured A1–A2 / Grammar A–Z data. The complete 5,000-word lexicon, 2,000-word PDF, and licensed real-photo library are still in progress.</footer>
+<footer class="foot">EnziVolt Education · Italian Learning Hub<br>EnziVolt Education · Italian Learning Hub. This learning hub is an evolving educational resource. Vocabulary, pronunciation approximations, lessons and browser audio should be reviewed by a qualified Italian-language teacher before formal use.</footer>
 <script>
 let words=[];
 let flash=[];
@@ -115,5 +116,5 @@ loadVocabulary();loadCourse();loadGrammar();
 function convertRoman(){let n=parseInt(document.getElementById('roman-number').value,10);if(!Number.isInteger(n)||n<1||n>3999){document.getElementById('roman-result').textContent='১ থেকে ৩৯৯৯ লিখুন';return}let vals=[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']],s='';for(const [v,sy] of vals){while(n>=v){s+=sy;n-=v}}document.getElementById('roman-result').textContent=s}
 
 </script>
-<script src="italian-learning-enhancements.js"></script>
+<script src="italian-learning-enhancements.js"></script><script src="italian-learning-selftest.js"></script>
 </body></html>
