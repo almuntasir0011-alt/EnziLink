@@ -36,9 +36,9 @@
 <article class="lesson"><b>05 · Work Italian</b><h3>কাজের ভাষা</h3><p>কর্মক্ষেত্র, নিরাপত্তা, টুলস ও ইলেকট্রিক্যাল কাজের শব্দ।</p></article>
 <article class="lesson"><b>06 · Essentials</b><h3>মৌলিক তথ্য</h3><p>মাস, সপ্তাহের দিন, সংখ্যা, Roman numerals ও তারিখ।</p></article>
 </div>
-<section class="panel" style="margin-top:22px"><h2>শব্দ শেখার টেবিল</h2><p class="muted">এখানে প্রাথমিক শব্দের নমুনা দেওয়া হলো। উচ্চারণ শুনতে 🔊 চাপুন।</p>
+<section class="panel" style="margin-top:22px"><h2>শব্দ শেখার টেবিল</h2><p class="muted">বর্তমানে ১১১টি যাচাইযোগ্য প্রাথমিক শব্দ যোগ করা হয়েছে; এটি সম্পূর্ণ ৫,০০০ শব্দ নয়। উচ্চারণ শুনতে 🔊 চাপুন।</p><p id="vocab-count" class="muted">শব্দ তালিকা লোড হচ্ছে…</p>
 <div class="vocab-tools"><input id="search" placeholder="ইতালিয়ান বা বাংলা শব্দ খুঁজুন…" oninput="renderWords()"><button class="btn" onclick="document.getElementById('search').value='';renderWords()">সব দেখুন</button></div>
-<div class="table-wrap"><table><thead><tr><th>Italiano</th><th>বাংলা উচ্চারণ</th><th>English</th><th>বাংলা অর্থ</th><th>Audio</th></tr></thead><tbody id="wordrows"></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Italiano</th><th>বাংলা উচ্চারণ</th><th>English meaning</th><th>English pronunciation</th><th>বাংলা অর্থ</th><th>Audio</th></tr></thead><tbody id="wordrows"></tbody></table></div>
 </section>
 <section class="panel" style="margin-top:22px"><h2>মৌলিক Grammar</h2><p><b>Essere — হওয়া</b></p><p>Io sono — আমি আছি / আমি হই</p><p>Tu sei — তুমি আছ / তুমি হও</p><p>Lui/Lei è — সে আছে / সে হয়</p><button class="btn primary" onclick="speak('Io sono, tu sei, lui è, noi siamo, voi siete, loro sono')">🔊 essere ক্রিয়া শুনুন</button><hr style="border-color:var(--line);margin:20px 0"><p><b>Avere — থাকা /拥有</b></p><p>Io ho — আমার আছে</p><p>Tu hai — তোমার আছে</p><button class="btn" onclick="speak('Io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno')">🔊 avere ক্রিয়া শুনুন</button></section>
 
@@ -50,7 +50,8 @@
 </div></section>
 <section class="panel" style="margin-top:22px" id="grammar-a-z">
 <h2>Grammar A–Z · ব্যাকরণ শেখার রোডম্যাপ</h2><p class="muted">প্রতিটি বিষয় উদাহরণ, বাংলা ব্যাখ্যা ও অনুশীলনসহ ধারাবাহিকভাবে পড়ার জন্য সাজানো হয়েছে।</p>
-<div class="lesson-grid">
+<div class="lesson-grid" id="grammar-units"><p class="muted">Grammar A–Z লোড হচ্ছে…</p></div>
+<div class="lesson-grid" style="margin-top:12px">
 <article class="lesson"><b>A–F</b><p><strong>A</strong> Articles (il/la/un/una)<br><strong>B</strong> Basic word order<br><strong>C</strong> Common conjunctions<br><strong>D</strong> Demonstratives (questo/quello)<br><strong>E</strong> Essere &amp; stare<br><strong>F</strong> Feminine/masculine nouns</p></article>
 <article class="lesson"><b>G–L</b><p><strong>G</strong> Gender &amp; number<br><strong>H</strong> avere expressions<br><strong>I</strong> Indefinite articles<br><strong>J</strong> Loan words &amp; spelling<br><strong>K</strong> Foreign-letter words<br><strong>L</strong> Locations &amp; prepositions</p></article>
 <article class="lesson"><b>M–R</b><p><strong>M</strong> Modal verbs (potere/dovere/volere)<br><strong>N</strong> Negation (non)<br><strong>O</strong> Object pronouns<br><strong>P</strong> Present tense<br><strong>Q</strong> Question forms<br><strong>R</strong> Reflexive verbs</p></article>
@@ -58,7 +59,7 @@
 </div>
 </section>
 <section class="panel" style="margin-top:22px" id="path">
-<h2>A1–A2 পাঠক্রম</h2><div class="lesson-grid">
+<h2>A1–A2 পাঠক্রম</h2><p class="muted">CEFR-এর বাস্তব যোগাযোগভিত্তিক লক্ষ্য অনুসারে সাজানো ৮টি মডিউল।</p><div class="lesson-grid" id="course-units"><p class="muted">পাঠক্রম লোড হচ্ছে…</p></div><div class="lesson-grid" style="margin-top:12px">
 <article class="lesson"><b>A1 · Unit 1–4</b><p>Greetings, alphabet &amp; pronunciation; introducing yourself; numbers, dates and time; family and daily routine.</p></article>
 <article class="lesson"><b>A1 · Unit 5–8</b><p>Food and shopping; directions and transport; home and city; present tense and basic questions.</p></article>
 <article class="lesson"><b>A2 · Unit 1–4</b><p>Describe past events; passato prossimo; travel and accommodation; health and appointments.</p></article>
@@ -68,15 +69,35 @@
 <h2>ইলেকট্রিক্যাল কাজের ইতালিয়ান</h2><p>elettricista — ইলেকট্রিশিয়ান · impianto elettrico — বৈদ্যুতিক ব্যবস্থা · interruttore — সুইচ · presa — সকেট · cavo — তার/কেবল · quadro elettrico — ইলেকট্রিক্যাল প্যানেল · guasto — ত্রুটি · manutenzione — রক্ষণাবেক্ষণ · sicurezza — নিরাপত্তা · tensione — ভোল্টেজ</p><button class="btn primary" onclick="speak('Sono un elettricista. Controllo l’impianto elettrico. Prima la sicurezza.')">🔊 কাজের বাক্য শুনুন</button><p><b>Sono un elettricista.</b> — আমি একজন ইলেকট্রিশিয়ান।<br><b>Controllo l’impianto elettrico.</b> — আমি বৈদ্যুতিক ব্যবস্থা পরীক্ষা করি।<br><b>Prima la sicurezza.</b> — নিরাপত্তা আগে।</p></section>
 <section class="panel" style="margin-top:22px" id="visual-learning"><h2>ছবি দিয়ে শেখা</h2><p class="muted">এখানে বাস্তব ছবির সংগ্রহ যোগ করার জায়গা রাখা হয়েছে। বর্তমানে এই সংস্করণে বাস্তব ছবির লাইব্রেরি সংযুক্ত হয়নি; ভুল বা অনিশ্চিত ছবির URL দেখানোর বদলে সেটি স্পষ্টভাবে চিহ্নিত রাখা হয়েছে। পরবর্তী আপডেটে অনুমতিপ্রাপ্ত ছবি যুক্ত করা হবে।</p><div class="lesson-grid"><article class="lesson"><b>Casa · বাড়ি</b><p>la porta — দরজা<br>la finestra — জানালা</p></article><article class="lesson"><b>Attrezzi · যন্ত্রপাতি</b><p>il cacciavite — স্ক্রু ড্রাইভার<br>la pinza — প্লায়ার্স</p></article><article class="lesson"><b>Città · শহর</b><p>la stazione — স্টেশন<br>la strada — রাস্তা</p></article></div></section>
 </main>
-<footer class="foot">EnziVolt Education · Italian Learning Hub<br>EnziVolt Education · Italian Learning Hub. This is an expanded learning roadmap; full 5,000-word lexicon, 2,000-word PDF and licensed real-photo library are still in preparation.</footer>
+<footer class="foot">EnziVolt Education · Italian Learning Hub<br>EnziVolt Education · Italian Learning Hub. Starter build: 111 vocabulary entries and structured A1–A2 / Grammar A–Z data. The complete 5,000-word lexicon, 2,000-word PDF, and licensed real-photo library are still in progress.</footer>
 <script>
-const words=[
+let words=[];
+let flash=[];
+let fi=0;
+/* Starter dataset is loaded from italian-vocabulary-100.json. */
+const oldWords=[
 ["ciao","চাও","hello / bye","হ্যালো / বিদায়"],["buongiorno","বুয়োনজর্নো","good morning / good day","সুপ্রভাত / শুভদিন"],["buonasera","বুয়োনাসেরা","good evening","শুভ সন্ধ্যা"],["grazie","গ্রাৎসিয়ে","thank you","ধন্যবাদ"],["prego","প্রেগো","you're welcome","স্বাগতম"],["per favore","পের ফাভোরে","please","দয়া করে"],["scusa","স্কুজা","sorry / excuse me","দুঃখিত"],["sì","সি","yes","হ্যাঁ"],["no","নো","no","না"],["acqua","আক্কুয়া","water","পানি"],["pane","পানে","bread","রুটি"],["casa","কাজা","house / home","বাড়ি"],["lavoro","লাভোরো","work / job","কাজ / চাকরি"],["famiglia","ফামিলিয়া","family","পরিবার"],["amico","আমিকো","friend (male)","বন্ধু"],["amica","আমিকা","friend (female)","বান্ধবী"],["oggi","ওজ্জি","today","আজ"],["domani","দোমানি","tomorrow","আগামীকাল"],["elettricista","এলেত্ত্রিচিস্তা","electrician","ইলেকট্রিশিয়ান"],["sicurezza","সিকুরেৎসা","safety / security","নিরাপত্তা"]];
-const flash=words.slice(0,10);let fi=0;
+
 function speak(t){if(!('speechSynthesis'in window)){alert('এই ব্রাউজারে অডিও সুবিধা নেই।');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='it-IT';u.rate=.82;speechSynthesis.speak(u)}
-function renderWords(){let q=document.getElementById('search').value.toLowerCase();let rows=words.filter(w=>w.join(' ').toLowerCase().includes(q));document.getElementById('wordrows').innerHTML=rows.map(w=>'<tr><td><b>'+w[0]+'</b></td><td>'+w[1]+'</td><td>'+w[2]+'</td><td>'+w[3]+'</td><td><button class="listen" onclick="speak('+JSON.stringify(w[0])+')">🔊</button></td></tr>').join('')}
-function nextFlash(){fi=(fi+1)%flash.length;document.getElementById('flashword').textContent=flash[fi][0];document.getElementById('flashmeaning').textContent=flash[fi][3];document.getElementById('flashmeaning').hidden=true}
-renderWords();
+function renderWords(){
+ let q=document.getElementById('search').value.toLowerCase();
+ let rows=words.filter(w=>[w.italian,w.bengali_pronunciation,w.english_meaning,w.english_pronunciation,w.bengali_meaning].join(' ').toLowerCase().includes(q));
+ document.getElementById('wordrows').innerHTML=rows.map(w=>'<tr><td><b>'+w.italian+'</b></td><td>'+w.bengali_pronunciation+'</td><td>'+w.english_meaning+'</td><td>'+w.english_pronunciation+'</td><td>'+w.bengali_meaning+'</td><td><button class="listen" onclick="speak('+JSON.stringify(w.italian)+')">🔊</button></td></tr>').join('');
+}
+function nextFlash(){if(!flash.length)return;fi=(fi+1)%flash.length;document.getElementById('flashword').textContent=flash[fi].italian;document.getElementById('flashmeaning').textContent=flash[fi].bengali_meaning;document.getElementById('flashmeaning').hidden=true}
+async function loadVocabulary(){
+ try{let response=await fetch('italian-vocabulary-100.json');if(!response.ok)throw new Error('load failed');let data=await response.json();words=data.words||[];flash=words.slice(0,10);if(flash.length){document.getElementById('flashword').textContent=flash[0].italian;document.getElementById('flashmeaning').textContent=flash[0].bengali_meaning}renderWords();document.getElementById('vocab-count').textContent=words.length+'টি প্রাথমিক শব্দ';}
+ catch(e){document.getElementById('vocab-count').textContent='শব্দ তালিকা লোড হয়নি; পেজ Refresh করুন।';}
+}
+async function loadCourse(){
+ try{const r=await fetch('italian-a1-a2-course.json');const data=await r.json();document.getElementById('course-units').innerHTML=data.units.map((u,i)=>'<article class="lesson"><b>'+u.level+' · Unit '+(i+1)+'</b><h3>'+u.title+'</h3><p><strong>Topics:</strong> '+u.goals.join('; ')+'</p><p><strong>Grammar:</strong> '+u.grammar.join('; ')+'</p><p><strong>Speaking:</strong> '+u.speaking.join('; ')+'</p></article>').join('');}
+ catch(e){document.getElementById('course-units').textContent='পাঠক্রম লোড করা যায়নি।'}
+}
+async function loadGrammar(){
+ try{const r=await fetch('italian-grammar-a-z.json');const data=await r.json();document.getElementById('grammar-units').innerHTML=data.topics.map(t=>'<article class="lesson"><b>'+t[0]+' · '+t[1]+'</b><p><strong>উদাহরণ:</strong> '+t[2]+'</p><p>'+t[3]+'</p></article>').join('');}
+ catch(e){document.getElementById('grammar-units').textContent='Grammar index লোড করা যায়নি।'}
+}
+loadVocabulary();loadCourse();loadGrammar();
 
 function convertRoman(){let n=parseInt(document.getElementById('roman-number').value,10);if(!Number.isInteger(n)||n<1||n>3999){document.getElementById('roman-result').textContent='১ থেকে ৩৯৯৯ লিখুন';return}let vals=[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']],s='';for(const [v,sy] of vals){while(n>=v){s+=sy;n-=v}}document.getElementById('roman-result').textContent=s}
 
