@@ -49,14 +49,9 @@
 <div class="vocab-tools"><input id="search" placeholder="ইতালিয়ান বা বাংলা শব্দ খুঁজুন…" oninput="renderWords()"><button class="btn" onclick="document.getElementById('search').value='';renderWords()">সব দেখুন</button></div>
 <div class="table-wrap"><table><thead><tr><th>Italiano</th><th>বাংলা উচ্চারণ</th><th>English meaning</th><th>English pronunciation</th><th>বাংলা অর্থ</th><th>Audio</th></tr></thead><tbody id="wordrows"></tbody></table></div>
 </section>
-<section class="panel" style="margin-top:22px"><h2>মৌলিক Grammar</h2><p><b>Essere — হওয়া</b></p><p>Io sono — আমি আছি / আমি হই</p><p>Tu sei — তুমি আছ / তুমি হও</p><p>Lui/Lei è — সে আছে / সে হয়</p><button class="btn primary" onclick="speak('Io sono, tu sei, lui è, noi siamo, voi siete, loro sono')">🔊 essere ক্রিয়া শুনুন</button><hr style="border-color:var(--line);margin:20px 0"><p><b>Avere — থাকা /拥有</b></p><p>Io ho — আমার আছে</p><p>Tu hai — তোমার আছে</p><button class="btn" onclick="speak('Io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno')">🔊 avere ক্রিয়া শুনুন</button></section>
+<section class="panel" style="margin-top:22px"><h2>মৌলিক Grammar</h2><p><b>Essere — হওয়া</b></p><p>Io sono — আমি আছি / আমি হই</p><p>Tu sei — তুমি আছ / তুমি হও</p><p>Lui/Lei è — সে আছে / সে হয়</p><button class="btn primary" onclick="speak('Io sono, tu sei, lui è, noi siamo, voi siete, loro sono')">🔊 essere ক্রিয়া শুনুন</button><hr style="border-color:var(--line);margin:20px 0"><p><b>Avere — থাকা</b></p><p>Io ho — আমার আছে</p><p>Tu hai — তোমার আছে</p><button class="btn" onclick="speak('Io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno')">🔊 avere ক্রিয়া শুনুন</button></section>
 
-<section class="panel" style="margin-top:22px" id="calendar">
-<h2>ক্যালেন্ডার ও সংখ্যা · Calendario e numeri</h2>
-<div class="layout" style="margin-top:0">
-<div><h3>সপ্তাহের দিন</h3><p>Lunedì — সোমবার · Martedì — মঙ্গলবার · Mercoledì — বুধবার · Giovedì — বৃহস্পতিবার · Venerdì — শুক্রবার · Sabato — শনিবার · Domenica — রবিবার</p><h3>মাসের নাম</h3><p>Gennaio — জানুয়ারি · Febbraio — ফেব্রুয়ারি · Marzo — মার্চ · Aprile — এপ্রিল · Maggio — মে · Giugno — জুন · Luglio — জুলাই · Agosto — আগস্ট · Settembre — সেপ্টেম্বর · Ottobre — অক্টোবর · Novembre — নভেম্বর · Dicembre — ডিসেম্বর</p></div>
-<div><h3>সংখ্যা ০–১০</h3><p>zero, uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci</p><h3>Roman numerals</h3><p>I=1 · V=5 · X=10 · L=50 · C=100 · D=500 · M=1000</p><label for="roman-number">সংখ্যা লিখুন (1–3999)</label><input id="roman-number" type="number" min="1" max="3999" value="2026" style="width:100%;margin:8px 0;background:#07111e;color:white;border:1px solid var(--line);border-radius:10px;padding:10px"><button class="btn primary" onclick="convertRoman()">Roman-এ রূপান্তর</button><p id="roman-result" class="answer">MMXXVI</p></div>
-</div></section>
+<section class="panel" style="margin-top:22px" id="roman-numerals"><h2>Roman numerals · রোমান সংখ্যা</h2><p class="muted">I=1 · V=5 · X=10 · L=50 · C=100 · D=500 · M=1000</p><label for="roman-number">সংখ্যা লিখুন (1–3999)</label><input id="roman-number" type="number" min="1" max="3999" value="2026" style="width:100%;margin:8px 0;background:#07111e;color:white;border:1px solid var(--line);border-radius:10px;padding:10px"><button class="btn primary" onclick="convertRoman()">Roman-এ রূপান্তর</button><p id="roman-result" class="answer">MMXXVI</p></section>
 <section class="panel" style="margin-top:22px" id="quality-check"><h2>Learning Hub Quality Check</h2><p class="muted">Run a quick check of the learning data and browser features on this device.</p><button class="btn primary" id="run-selftest" type="button">Run quality check</button><div id="selftest-output" class="muted" role="status" aria-live="polite" style="margin-top:12px">Not checked yet.</div></section>
 <section class="panel" style="margin-top:22px" id="grammar-a-z">
 <h2>Grammar A–Z · ব্যাকরণ শেখার রোডম্যাপ</h2><p class="muted">প্রতিটি বিষয় উদাহরণ, বাংলা ব্যাখ্যা ও অনুশীলনসহ ধারাবাহিকভাবে পড়ার জন্য সাজানো হয়েছে।</p>
@@ -87,7 +82,7 @@
 <p><b>দশকের সংখ্যা:</b> trenta 30 · quaranta 40 · cinquanta 50 · sessanta 60 · settanta 70 · ottanta 80 · novanta 90 · cento 100 · mille 1,000</p>
 </section>
 </main>
-<footer class="foot">EnziVolt Education · Italian Learning Hub<br>EnziVolt Education · Italian Learning Hub. This learning hub is an evolving educational resource. Vocabulary, pronunciation approximations, lessons and browser audio should be reviewed by a qualified Italian-language teacher before formal use.</footer>
+<footer class="foot">EnziVolt Education · Italian Learning Hub. This learning hub is an evolving educational resource. Vocabulary, pronunciation approximations, lessons and browser audio should be reviewed by a qualified Italian-language teacher before formal use.</footer>
 <script>
 let words=[];
 let flash=[];
